@@ -1,0 +1,2 @@
+# studyroom
+global study room
